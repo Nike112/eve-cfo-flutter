@@ -1,0 +1,48 @@
+name: eve_cfo_app
+description: AI Automated CFO Agent - Flutter App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # JSON & Data
+  json_annotation: ^4.8.1
+  
+  # Excel/CSV Parsing
+  excel: ^2.1.0
+  csv: ^5.0.2
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # UI
+  flutter_markdown: ^0.6.18
+  
+  # Utilities
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/financial-formulas.json
+    - assets/prediction-formulas.json
